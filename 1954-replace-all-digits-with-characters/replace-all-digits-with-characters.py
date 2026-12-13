@@ -1,11 +1,6 @@
 class Solution:
     def replaceDigits(self, s: str) -> str:
-        """  
-        english letters even
-        digits odd 
-        shift (a,5 ) iy will reaturn the necaay
-        
-        """
+       
         def shift(char , num):
             return  chr(ord(char) + int(num))
         new_s = ""
